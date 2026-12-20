@@ -150,8 +150,8 @@ The result is sorted by revenue (highest first), then by event ID (smallest firs
 ---
 
 ## Viva Video
-Viva video link (one Google Drive folder or unlisted YouTube playlist containing all four answers, labelled Q1 to Q4):  
-`<paste your public Google Drive folder or YouTube playlist link here>`
+Viva video link: [Google Drive](https://drive.google.com/drive/folders/14QYPuZucff6AZlX-c33xNfgU5Ki1Vzs-?usp=sharing)
+
 
 ---
 
